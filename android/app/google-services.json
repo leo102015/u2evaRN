@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "77297723577",
+    "project_id": "evaluacionu2-ffa8b",
+    "storage_bucket": "evaluacionu2-ffa8b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:77297723577:android:e1488c4b8863e2ea60d368",
+        "android_client_info": {
+          "package_name": "com.evaluacionrn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCd4gQv1JaH2bmvMLQQjH_6K5nMfvX2bnc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
